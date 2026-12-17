@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de Privacidad y Consentimiento OAuth — PostForge</title>
+  <meta name="description" content="Política de Privacidad y Política de Uso Limitado de Datos de Google API para PostForge.">
+  <link rel="icon" type="image/x-icon" href="./assets/favicon.ico">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html">
+        <img src="./assets/logo.svg" alt="PostForge Logo">
+        <span>PostForge</span>
+      </a>
+      <nav class="nav">
+        <a href="./index.html">Inicio</a>
+        <a href="./index.html#descargas">Descargas</a>
+        <a href="./privacy.html">Política de Privacidad</a>
+        <a href="./terms.html">Términos de Uso</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="legal-card">
+      <h1>Política de Privacidad y Consentimiento de Google Drive</h1>
+      <p style="color:var(--text-muted); font-size:13px;">Última actualización: 2026 — Aplicación: PostForge</p>
+
+      <p>
+        <strong>PostForge</strong> es una aplicación de escritorio diseñada para funcionar 100% offline. Respetamos tu privacidad y no operamos servidores externos propios ni recopilamos telemetría, analíticas o rastreo sobre tus consultas, entornos o credenciales.
+      </p>
+
+      <h2>1. Datos almacenados localmente</h2>
+      <ul>
+        <li>Todas tus colecciones, carpetas, peticiones HTTP/GraphQL/gRPC/MQTT/WebSocket, historial, variables de entorno y secretos del Vault permanecen en una base de datos SQLite local en tu propio dispositivo.</li>
+        <li>Si utilizas el modo <strong>Git Sync</strong>, las exportaciones se escriben únicamente en la carpeta local que selecciones.</li>
+      </ul>
+
+      <h2>2. Uso opcional de la API de Google Drive (OAuth 2.0)</h2>
+      <p>
+        La conexión con Google Drive es <strong>estrictamente opcional</strong> y solo se inicia cuando el usuario hace clic en <strong>Conectar con Google</strong> dentro de la pestaña Google Drive Backup. PostForge solicita únicamente estos permisos (scopes):
+      </p>
+      <ul>
+        <li><code>https://www.googleapis.com/auth/drive.file</code>: permite crear, leer, actualizar y eliminar exclusivamente archivos de respaldo creados por PostForge dentro de la carpeta <code>PostForge Backups</code> de tu Google Drive. PostForge <strong>no puede ver ni modificar</strong> otros archivos o carpetas de tu Google Drive.</li>
+        <li><code>openid</code>, <code>email</code> y <code>profile</code>: utilizados únicamente para mostrar en pantalla qué cuenta de Google está conectada.</li>
+      </ul>
+
+      <h2>3. Qué hace PostForge con los datos de Google y dónde se guardan</h2>
+      <ul>
+        <li>Los tokens OAuth (<code>access_token</code> y <code>refresh_token</code>) obtenidos tras tu autorización en el navegador se guardan únicamente en la base de datos SQLite local de tu equipo mediante flujo loopback local (<code>http://127.0.0.1</code>) con PKCE.</li>
+        <li>La comunicación se realiza de forma directa desde tu dispositivo hacia los servidores oficiales de Google (<code>oauth2.googleapis.com</code> y <code>www.googleapis.com</code>). PostForge no transmite ni comparte tus datos con terceros, anunciantes ni modelos de IA.</li>
+        <li>Puedes desconectar tu cuenta en cualquier momento desde PostForge o revocar el acceso directamente desde tu cuenta de Google en <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">myaccount.google.com/permissions</a> y borrar la carpeta <code>PostForge Backups</code> de tu Drive.</li>
+      </ul>
+
+      <h2>4. Google API Services User Data Policy — Limited Use Disclosure</h2>
+      <p>
+        PostForge's use and transfer to any other app of information received from Google APIs will adhere to the
+        <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>,
+        including the <strong>Limited Use requirements</strong>.
+      </p>
+      <ul>
+        <li>Google Drive file access (<code>drive.file</code>) is used exclusively to create, synchronize, restore, download, or delete user-initiated PostForge backup snapshots stored in the user's own Google Drive folder (<code>PostForge Backups</code>).</li>
+        <li>User profile information (<code>openid</code>, <code>email</code>, <code>profile</code>) is displayed locally in the application UI so the user knows which account is connected.</li>
+        <li>PostForge does not sell Google user data, does not use it for advertising, and does not transfer Google user data to third parties or AI/ML training systems.</li>
+      </ul>
+
+      <h2>5. Contacto</h2>
+      <p>
+        Si tienes preguntas sobre esta Política de Privacidad o sobre cómo PostForge gestiona tu respaldo local o en Google Drive, puedes contactarnos a través del repositorio oficial del proyecto o del correo de soporte registrado en la pantalla de consentimiento de Google.
+      </p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>PostForge v1.0.0 — Política de Privacidad</span>
+      <div class="nav">
+        <a href="./index.html">Inicio</a>
+        <a href="./terms.html">Términos de Uso</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

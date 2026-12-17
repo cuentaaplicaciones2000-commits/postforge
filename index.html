@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PostForge — Cliente API 100% Offline con Sincronización en Google Drive</title>
+  <meta name="description" content="PostForge es una aplicación de escritorio para pruebas de APIs REST, GraphQL, WebSocket, gRPC y MQTT que funciona 100% offline con respaldo opcional en Google Drive.">
+  <link rel="icon" type="image/x-icon" href="./assets/favicon.ico">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html">
+        <img src="./assets/logo.svg" alt="PostForge Logo">
+        <span>PostForge</span>
+      </a>
+      <nav class="nav">
+        <a href="#caracteristicas">Características</a>
+        <a href="#descargas">Descargas</a>
+        <a href="#privacidad-drive">Uso de Google Drive</a>
+        <a href="./privacy.html">Política de Privacidad</a>
+        <a href="./terms.html">Términos de Uso</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="badges">
+        <span class="badge">100% Offline</span>
+        <span class="badge">Windows y Linux</span>
+        <span class="badge">SQLite Local</span>
+        <span class="badge">Sincronización Google Drive Opcional</span>
+      </div>
+      <h1>Cliente API de escritorio rápido, offline y sin cuentas obligatorias</h1>
+      <p>
+        Diseña, prueba y automatiza APIs HTTP, GraphQL, WebSocket, Socket.IO, SSE, gRPC y MQTT con compatibilidad completa con colecciones de Postman y respaldo cifrado o sincronizado en tu propia carpeta de Google Drive.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#descargas">Descargar PostForge v1.0.0</a>
+        <a class="btn" href="./privacy.html">Política de Privacidad</a>
+      </div>
+    </section>
+
+    <section id="caracteristicas" class="section">
+      <h2 class="section-title">Características principales</h2>
+      <p class="section-sub">Todo lo que necesitas para probar APIs en local o en red sin depender de servidores externos.</p>
+      <div class="grid-3">
+        <article class="card">
+          <h3>Multi-protocolo completo</h3>
+          <p>Soporte nativo para HTTP/HTTPS, GraphQL, WebSocket, Socket.IO, Server-Sent Events (SSE), gRPC (con parsers Protobuf) y MQTT.</p>
+        </article>
+        <article class="card">
+          <h3>Compatible con Postman</h3>
+          <p>Importa colecciones <code>.postman_collection</code> (v1, v2.0 y v2.1), environments, globals, Postman Dump, OpenAPI/Swagger, HAR y cURL — incluso arrastrando y soltando archivos sobre la ventana.</p>
+        </article>
+        <article class="card">
+          <h3>Editor inteligente con guías y variables</h3>
+          <p>Líneas punteadas de alcance para llaves/corchetes, plegado de bloques (<code>code folding</code>), tipografía personalizable y resaltado en azul o rojo de variables definidas o sin valor.</p>
+        </article>
+        <article class="card">
+          <h3>Guardado seguro con Ctrl+S o Automático</h3>
+          <p>Por defecto mantiene tus borradores persistentes sin sobrescribir hasta pulsar <code>Ctrl+S</code>, con indicador de pestañas modificadas y confirmación al cerrar pestañas sucias.</p>
+        </article>
+        <article class="card">
+          <h3>Colecciones, Runner, Flows, Mocks y Vault</h3>
+          <p>Organiza con arrastrar y soltar entre carpetas o workspaces, ejecuta baterías de tests, levanta Mock Servers locales, diseña Flows visuales y protege secretos con cifrado AES-256-GCM en Vault.</p>
+        </article>
+        <article class="card">
+          <h3>Respaldo en tu Google Drive y Git Sync</h3>
+          <p>Conecta tu cuenta de Google en un clic para respaldar y sincronizar bidireccionalmente entre equipos en tu carpeta visible <code>PostForge Backups</code>, o usa Git Sync local 100% sin internet.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="descargas" class="section">
+      <h2 class="section-title">Descargas oficiales (v1.0.0)</h2>
+      <p class="section-sub">Instaladores independientes para Windows y Linux. Funcionan completamente offline tras instalar.</p>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Windows (64-bit)</h3>
+          <p>Elige entre instalador tradicional con desinstalador en Windows o versión portable sin instalación.</p>
+          <div class="download-list">
+            <div class="download-item">
+              <div>
+                <strong>Instalador Windows (NSIS)</strong>
+                <div class="download-meta">PostForge_1.0.0_x64-setup.exe — Incluye desinstalador en Panel de Control</div>
+              </div>
+              <a class="btn btn-primary" href="./downloads/PostForge_1.0.0_x64-setup.exe" download>Descargar .exe</a>
+            </div>
+            <div class="download-item">
+              <div>
+                <strong>Versión Portable (ZIP)</strong>
+                <div class="download-meta">PostForge_1.0.0_Windows_Portable.zip — Descomprimir y ejecutar sin instalar</div>
+              </div>
+              <a class="btn" href="./downloads/PostForge_1.0.0_Windows_Portable.zip" download>Descargar .zip</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Linux (x86_64)</h3>
+          <p>Paquetes nativos construidos para Debian/Ubuntu, Fedora/RHEL y AppImage universal.</p>
+          <div class="download-list">
+            <div class="download-item">
+              <div>
+                <strong>Debian / Ubuntu (.deb)</strong>
+                <div class="download-meta">PostForge_1.0.0_amd64.deb</div>
+              </div>
+              <a class="btn btn-primary" href="./downloads/PostForge_1.0.0_amd64.deb" download>Descargar .deb</a>
+            </div>
+            <div class="download-item">
+              <div>
+                <strong>Fedora / RHEL / openSUSE (.rpm)</strong>
+                <div class="download-meta">PostForge-1.0.0-1.x86_64.rpm</div>
+              </div>
+              <a class="btn" href="./downloads/PostForge-1.0.0-1.x86_64.rpm" download>Descargar .rpm</a>
+            </div>
+            <div class="download-item">
+              <div>
+                <strong>AppImage Universal</strong>
+                <div class="download-meta">PostForge_1.0.0_amd64.AppImage</div>
+              </div>
+              <a class="btn" href="./downloads/PostForge_1.0.0_amd64.AppImage" download>Descargar .AppImage</a>
+            </div>
+          </div>
+          <div class="code-box">sudo apt install ./PostForge_1.0.0_amd64.deb &nbsp;&nbsp;# Ubuntu / Debian<br>chmod +x PostForge_1.0.0_amd64.AppImage && ./PostForge_1.0.0_amd64.AppImage</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="privacidad-drive" class="section">
+      <div class="notice-box">
+        <h3 style="margin-top:0;">Transparencia sobre Google Drive y permisos OAuth</h3>
+        <p style="margin:0 0 10px; color:var(--text-secondary);">
+          La integración con Google Drive en PostForge es <strong>totalmente opcional</strong>. Si decides conectar tu cuenta de Google, PostForge solicita únicamente el permiso restringido <code>https://www.googleapis.com/auth/drive.file</code> (solo los archivos creados por PostForge dentro de tu carpeta <code>PostForge Backups</code>) además de <code>openid email profile</code> para mostrar el correo conectado.
+        </p>
+        <p style="margin:0; font-size:14px;">
+          PostForge no tiene servidores intermedios ni recopila telemetría: tus credenciales OAuth locales se almacenan únicamente en tu equipo y puedes leer todos los detalles en nuestra <a href="./privacy.html">Política de Privacidad</a> y <a href="./terms.html">Términos de Uso</a>.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>PostForge v1.0.0 — Cliente API Offline</span>
+      <div class="nav">
+        <a href="./index.html">Inicio</a>
+        <a href="./privacy.html">Política de Privacidad</a>
+        <a href="./terms.html">Términos de Uso</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
